@@ -8,7 +8,11 @@
 
 Sauron Sentinel is a local Windows security-monitoring application with a Turkish desktop window, a read-only Windows Event Log collector, persistent SQLite storage, and an explainable rule engine. It shows real observations from the current computer, source availability, and alerts backed by event evidence. The same dashboard is also available through the local browser/CLI mode.
 
-**Version 0.4.1 updates the Windows portable package for downloaded copies.** The desktop preview includes first-use source guidance, explanations for all ten bundled heuristics, per-alert review notes, persistent preferences, and optional Windows desktop notifications. The earlier read-only checkpoint is documented separately. [0.4.0 validation record](docs/validation-v0.4.md)
+**[Download 0.4.1 for Windows x64](https://github.com/WorksDevLabs/sauron-sentinel/releases/download/v0.4.1/Sauron-Sentinel-0.4.1-Windows-x64.zip)** · [Release notes and checksums](https://github.com/WorksDevLabs/sauron-sentinel/releases/tag/v0.4.1) · [Roadmap](docs/roadmap.md)
+
+Development is paused at the 0.4.1 preview. The **Sistem Güvenliği** panel runs a read-only check when you select it. Its results last for the current window session.
+
+The desktop preview includes first-use source guidance, explanations for all ten bundled heuristics, per-alert review notes, persistent preferences, and optional Windows desktop notifications. The earlier read-only checkpoint is documented separately. [0.4.0 validation record](docs/validation-v0.4.md)
 
 The portable ZIP includes Python and application dependencies, so the target computer does not need a Python installation. The desktop window uses an existing Microsoft WebView2 Runtime. The core monitoring/CLI runtime still uses the Python standard library; desktop support is an optional dependency group.
 
@@ -16,7 +20,12 @@ RF Canvas, CSI Radar, and LabMate remain **future integration targets**. No Flip
 
 ## Portable Windows app
 
-1. Obtain the complete `Sauron-Sentinel-0.4.1-Windows-x64.zip` preview archive when available from [release assets](https://github.com/WorksDevLabs/sauron-sentinel/releases).
+1. Download the [Windows x64 ZIP](https://github.com/WorksDevLabs/sauron-sentinel/releases/download/v0.4.1/Sauron-Sentinel-0.4.1-Windows-x64.zip) and [SHA256SUMS.txt](https://github.com/WorksDevLabs/sauron-sentinel/releases/download/v0.4.1/SHA256SUMS.txt). In PowerShell, open the download folder and run the command below. Compare the hash with the entry for the ZIP in the checksum file. Stop if they differ.
+
+   ```powershell
+   Get-FileHash -Algorithm SHA256 -LiteralPath .\Sauron-Sentinel-0.4.1-Windows-x64.zip
+   ```
+
 2. Extract the whole ZIP to a folder you can access.
 3. Open the extracted `SauronSentinel` folder and double-click **`SauronSentinel.exe`**.
 
